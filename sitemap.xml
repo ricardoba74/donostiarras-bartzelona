@@ -3,12 +3,20 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://donostiarrasbartzelona.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://donostiarrasbartzelona.com/imgs/og-image.jpg</image:loc>
       <image:title>Peña Donostiarras Bartzelona — Peña oficial de la Real Sociedad en Barcelona</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://donostiarrasbartzelona.com/imgs/pena-villarreal-2026-01.webp</image:loc>
+      <image:title>Socios de la Peña Donostiarras Bartzelona junto al autobús de la Real Sociedad en Villarreal, diciembre de 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://donostiarrasbartzelona.com/imgs/pena-villarreal-2026-02.webp</image:loc>
+      <image:title>La bandera de la peña en la grada visitante del Estadio de la Cerámica, diciembre de 2026</image:title>
     </image:image>
     <image:image>
       <image:loc>https://donostiarrasbartzelona.com/imgs/pena-anoeta-2026-01.webp</image:loc>
